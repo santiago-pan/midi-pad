@@ -105,5 +105,10 @@ manifest.webmanifest  Web app manifest for installing to the home screen
 sw.js                 Service worker for offline use
 icon-*.png            App icons
 deploy.sh             Upload to S3 and clear the CloudFront cache
+LICENSE               MIT license
 docs/                 Screenshots for this README
 ```
+
+## License
+
+[MIT](LICENSE)
